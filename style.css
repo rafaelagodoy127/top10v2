@@ -1,0 +1,83 @@
+p {
+    font-size: 28px;
+}
+
+body {
+    background: linear-gradient(to bottom, #2b0c0c, #000000);
+    color: white;
+    text-align: center;
+}
+
+body:hover{
+    background: linear-gradient(to bottom, #2B0000, #3B0A0A);
+    
+}
+
+img{
+    opacity: 0.75;
+}
+
+img:hover{
+    opacity: 1;
+    border: 2px black solid;
+    zoom: 1.80;
+}
+
+h1 {
+    color: white;
+}
+
+#Until {
+    width: 35%;
+    height: 35%;
+}
+
+#Terror {
+    width: 30%;
+    height: 30%;
+}
+
+#fhill {
+    width: 35%;
+    height: 35%;
+}
+
+#fatal {
+    width: 35%;
+    height: 35%;
+}
+
+#Within {
+    width: 35%;
+    height: 35%;
+}
+
+#Fnaf {
+    width: 35%;
+    height: 35%;
+}
+
+#Outlast {
+    width: 35%;
+    height: 35%;
+}
+
+#Silent {
+    width: 35%;
+    height: 35%;
+}
+
+#Amnesia {
+    width: 35%;
+    height: 35%;
+}
+
+#Tlou {
+    width: 35%;
+    height: 35%;
+}
+
+#Resident {
+    width: 35%;
+    height: 35%;
+}
